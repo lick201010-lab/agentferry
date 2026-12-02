@@ -24,11 +24,19 @@
 
 ## What it does
 
+**Set up in seconds.** On first launch it finds your agents and conversations and sorts them into projects.
+
+<img src="assets/first-run.png" alt="First launch: AgentFerry found 2 agents and 18 conversations, organized into 6 projects">
+
 **Every project in one place.** Claude Code and Codex conversations, grouped by project, newest first.
 
 **Every limit side by side.** Codex limits come from its own records. Claude limits are estimated and marked with ~.
 
+<img src="assets/limits.png" alt="Codex limits: 73% of the 5-hour window and 54% of the week left">
+
 **Move work anywhere.** Hand a conversation to another agent, account or computer. A backup comes first, and every move can be undone.
+
+<img src="assets/move.png" alt="Copying this week's Claude conversations to Codex">
 
 **Rules, skills and backups.** Keep Claude and Codex rules and skills in sync, with automatic encrypted backups on your own disk.
 
@@ -55,7 +63,7 @@ Conversations are read and processed locally and never uploaded. The app goes on
 
 ## Download
 
-macOS 13 or later on Apple silicon. A Windows [preview](https://downloads.agentferry.app/AgentFerry-Windows.zip) is available but has not been tested on many computers yet.
+macOS 13 or later on Apple silicon, signed and notarized by Apple. A Windows [preview](https://downloads.agentferry.app/AgentFerry-Windows.zip) is available but has not been tested on many computers yet.
 
 Free to start. [Pro](https://agentferry.app/pricing) adds unlimited moves, automatic encrypted backup, one-click rules and skills across agents, and cloud-drive sync.
 
@@ -68,12 +76,13 @@ What changed in each version is under [Releases](https://github.com/lick201010-l
 
 **AgentFerry：所有 AI Agent，一个地方管好。** 给同时用好几个 Agent 和账号写代码的人做的 Mac 软件。
 
+- **几秒就绪**：第一次打开就找到你的 Agent 和对话，并按项目归好。
 - **所有项目一处看**：Claude Code 和 Codex 的对话按项目归好，最近的在最上面。
 - **额度并排看**：Codex 的额度直接来自它自己的记录；Claude 的是估算，带 ~ 标记。
 - **工作随处搬**：把对话交给另一个 Agent、账号或电脑。搬之前先备份，每一步都能撤销。
 - **规则、技能和备份**：Claude 和 Codex 的规则与技能保持同步，自动加密备份到你自己的硬盘。
 
-对话只在你的电脑上处理，不上传。需要 macOS 13 及以上、Apple 芯片；Windows 版是预览版。[下载 Mac 版](https://downloads.agentferry.app/AgentFerry-Mac.dmg) 或访问 [官网](https://agentferry.app)。
+对话只在你的电脑上处理，不上传。需要 macOS 13 及以上、Apple 芯片，已通过苹果签名和公证；Windows 版是预览版。[下载 Mac 版](https://downloads.agentferry.app/AgentFerry-Mac.dmg) 或访问 [官网](https://agentferry.app)。
 
 </details>
 
