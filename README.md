@@ -1,43 +1,82 @@
-# AgentFerry
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg">
+    <img src="assets/mark-light.svg" width="64" alt="AgentFerry">
+  </picture>
+</p>
 
-**All your agents. One place.**
+<h1 align="center">AgentFerry</h1>
 
-See your AI agents, move their conversations, and keep everything tidy, on your own computer.
+<p align="center">
+  All your AI agents. One place.<br>
+  A Mac app for people who code with several agents and accounts.
+</p>
 
-[Website](https://agentferry.app) · [Download](https://agentferry.app/#download) · [Pricing](https://agentferry.app/pricing)
+<p align="center">
+  <a href="https://downloads.agentferry.app/AgentFerry-Mac.dmg"><b>Download for Mac</b></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://agentferry.app">Website</a>
+</p>
+
+<p align="center">
+  <img src="assets/workbench.png" alt="The AgentFerry workbench: projects from Claude Code and Codex side by side, with the recent conversations of one project">
+</p>
 
 ## What it does
 
-- **Move** conversations between agents, accounts and computers. A backup is made first, originals are never touched, and every move can be undone.
-- **Usage**: every agent's limits side by side. Codex numbers come from its own records; Claude limits are estimated and marked with ~.
-- **Rules and skills**: keep Claude and Codex rules and skills in sync with one click.
-- **Backup**: automatic, encrypted local backups you can restore any time.
+**Every project in one place.** Claude Code and Codex conversations, grouped by project, newest first.
+
+**Every limit side by side.** Codex limits come from its own records. Claude limits are estimated and marked with ~.
+
+**Move work anywhere.** Hand a conversation to another agent, account or computer. A backup comes first, and every move can be undone.
+
+**Rules, skills and backups.** Keep Claude and Codex rules and skills in sync, with automatic encrypted backups on your own disk.
 
 ## Works with
 
-| Agent | Support |
-|---|---|
-| Claude Code, Codex | Full: moving, usage, rules and skills |
-| Cursor, GitHub Copilot | Move conversations out |
-| Gemini CLI, Cline, Roo Code, Aider | Experimental |
+<p>
+  <img src="assets/tools/tile-claude.png" width="40" alt="Claude Code" title="Claude Code">
+  <img src="assets/tools/tile-codex.png" width="40" alt="Codex" title="Codex">
+  &nbsp;&nbsp;
+  <img src="assets/tools/tile-cursor.png" width="40" alt="Cursor" title="Cursor">
+  <img src="assets/tools/tile-copilot.png" width="40" alt="GitHub Copilot" title="GitHub Copilot">
+  &nbsp;&nbsp;
+  <img src="assets/tools/tile-gemini.png" width="40" alt="Gemini CLI" title="Gemini CLI">
+  <img src="assets/tools/tile-cline.png" width="40" alt="Cline" title="Cline">
+  <img src="assets/tools/tile-roo.png" width="40" alt="Roo Code" title="Roo Code">
+  <img src="assets/tools/tile-aider.png" width="40" alt="Aider" title="Aider">
+</p>
 
-## Private by design
+Claude Code and Codex are fully supported. Conversations from Cursor and GitHub Copilot can be moved out. Gemini CLI, Cline, Roo Code and Aider are experimental.
 
-Your conversations are processed on your computer and never uploaded. The app goes online only to check for updates (you can turn this off) and, if you sign in, to confirm your membership. No telemetry.
+## Stays on your computer
+
+Conversations are read and processed locally and never uploaded. The app goes online only to check for updates, which you can turn off, and to confirm your membership if you sign in. No telemetry.
 
 ## Download
 
-| Platform | Download | Status |
-|---|---|---|
-| macOS 13+ on Apple silicon | [AgentFerry-Mac.dmg](https://downloads.agentferry.app/AgentFerry-Mac.dmg) | Beta |
-| Windows | [AgentFerry-Windows.zip](https://downloads.agentferry.app/AgentFerry-Windows.zip) | Preview, older build |
+macOS 13 or later on Apple silicon. A Windows [preview](https://downloads.agentferry.app/AgentFerry-Windows.zip) is available but has not been tested on many computers yet.
 
-Latest Mac version on 2 December 2026: **0.5.4**. The current version is always listed in [version.json](https://downloads.agentferry.app/version.json).
+Free to start. [Pro](https://agentferry.app/pricing) adds unlimited moves, automatic encrypted backup, one-click rules and skills across agents, and cloud-drive sync.
 
-Free to start. Pro adds unlimited moves, automatic encrypted backup, one-click rules and skills across agents, and cloud-drive sync.
+What changed in each version is under [Releases](https://github.com/lick201010-lab/agentferry/releases). Found a bug or have an idea? [Open an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose).
 
----
+<details>
+<summary>中文</summary>
 
-**AgentFerry 中文简介**：在你自己的电脑上看清、搬动、整理所有 AI Agent。对话可以在 Agent、账号和电脑之间搬家，搬前先备份、可撤销；各家额度并排看；Claude 和 Codex 的规则与技能一键同步；自动加密备份。对话只在本机处理，不上传。
+<br>
 
-AgentFerry is closed-source. This repository holds the product overview only; the source code is not included.
+**AgentFerry：所有 AI Agent，一个地方管好。** 给同时用好几个 Agent 和账号写代码的人做的 Mac 软件。
+
+- **所有项目一处看**：Claude Code 和 Codex 的对话按项目归好，最近的在最上面。
+- **额度并排看**：Codex 的额度直接来自它自己的记录；Claude 的是估算，带 ~ 标记。
+- **工作随处搬**：把对话交给另一个 Agent、账号或电脑。搬之前先备份，每一步都能撤销。
+- **规则、技能和备份**：Claude 和 Codex 的规则与技能保持同步，自动加密备份到你自己的硬盘。
+
+对话只在你的电脑上处理，不上传。需要 macOS 13 及以上、Apple 芯片；Windows 版是预览版。[下载 Mac 版](https://downloads.agentferry.app/AgentFerry-Mac.dmg) 或访问 [官网](https://agentferry.app)。
+
+</details>
+
+<br>
+
+<sub>AgentFerry is closed-source. This repository holds the product page, release notes and issue tracker; the source code is not included. Tool names and logos belong to their owners and are used only to describe compatibility.</sub>
