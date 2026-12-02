@@ -1,0 +1,36 @@
+name: Report a bug
+description: Something in AgentFerry does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead. Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AgentFerry version
+      description: Settings, at the bottom
+      placeholder: "0.5.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Computer
+      options:
+        - macOS
+        - Windows
+    validations:
+      required: true
+  - type: input
+    id: agents
+    attributes:
+      label: Agents involved
+      placeholder: Claude Code, Codex
+  - type: markdown
+    attributes:
+      value: Please do not paste conversation contents, tokens or other private data. This page is public.
