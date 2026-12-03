@@ -19,24 +19,24 @@
 </p>
 
 <p align="center">
-  <img src="assets/workbench.png" alt="The AgentFerry workbench: projects from Claude Code and Codex side by side, with the recent conversations of one project">
+  <img src="assets/workbench.png" alt="The AgentFerry workbench: projects from Claude Code and Codex in one list, with the recent conversations of one project">
 </p>
 
 ## What it does
 
 **Set up in seconds.** On first launch it finds your agents and conversations and sorts them into projects.
 
-<img src="assets/first-run.png" alt="First launch: AgentFerry found 2 agents and 18 conversations, organized into 6 projects">
+<img src="assets/first-run.png" alt="First launch: AgentFerry found 4 agents and 18 conversations, organized into 6 projects">
 
 **Every project in one place.** Claude Code and Codex conversations, grouped by project, newest first.
 
 **Every limit side by side.** Codex limits come from its own records. Claude limits are estimated and marked with ~.
 
-<img src="assets/limits.png" alt="Codex limits: 73% of the 5-hour window and 54% of the week left">
+<img src="assets/limits.png" alt="Agents page: Codex has 54% of its weekly limit left, Claude is nearly out">
 
 **Move work anywhere.** Hand a conversation to another agent, account or computer. A backup comes first, and every move can be undone.
 
-<img src="assets/move.png" alt="Copying this week's Claude conversations to Codex">
+<img src="assets/move.png" alt="Handing the web-dashboard project from Claude, out of quota, to Codex">
 
 **Rules, skills and backups.** Keep Claude and Codex rules and skills in sync, with automatic encrypted backups on your own disk.
 
