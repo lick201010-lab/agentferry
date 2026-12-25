@@ -1,8 +1,8 @@
-[中文首页](../../README.zh-CN.md) · [使用手册](README.md) · [English](../en/start.md) · [下载 Mac 版 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
+[中文首页](../../README.zh-CN.md) · [使用手册](README.md) · [English](../en/start.md) · [下载 Mac 版 0.7.6](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg)
 
 # 安装和第一次打开
 
-1. [下载 Mac 版 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)。在苹果菜单的「关于本机」查看芯片和系统版本。需要 Apple 芯片和 macOS 13 或以上。
+1. [下载 Mac 版 0.7.6](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg)（[官网备用下载](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)）。在苹果菜单的「关于本机」查看芯片和系统版本。需要 Apple 芯片和 macOS 13 或以上。
 2. 双击下载好的 .dmg，打开 **Install AgentFerry**。安装后从「应用程序」启动 AgentFerry。已有旧版可以直接在左下角齿轮里点 **检查更新**。
 3. 点 **查找我的项目**。第一次可以先看列表，不必恢复、复制或清理任何内容。
 

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/chat.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/chat.md) · [Download for Mac 0.7.6](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg)
 
 # Pass a brief inside a connected chat
 

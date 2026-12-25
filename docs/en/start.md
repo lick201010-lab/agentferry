@@ -1,8 +1,8 @@
-[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/start.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/start.md) · [Download for Mac 0.7.6](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg)
 
 # Install and open AgentFerry
 
-1. [Download AgentFerry 0.7.6 for Mac](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg). Check **About This Mac** in the Apple menu. You need Apple silicon and macOS 13 or later.
+1. [Download AgentFerry 0.7.6 for Mac](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg) ([mirror on agentferry.app](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)). Check **About This Mac** in the Apple menu. You need Apple silicon and macOS 13 or later.
 2. Open the DMG and run **Install AgentFerry**. Launch AgentFerry from Applications. Already installed? Open the gear at the bottom left and choose **Check for updates**.
 3. Choose **Find my projects**. You can inspect the list before restoring, copying or removing anything.
 

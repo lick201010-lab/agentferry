@@ -1,9 +1,9 @@
-[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/faq.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/faq.md) · [Download for Mac 0.7.6](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg)
 
 # Troubleshooting
 
 ### Which file should I download?
-Use the [Mac installer](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg) ending in .dmg. GitHub’s Source code archives contain public documentation. The older Windows preview differs from this Mac guide.
+Use the [Mac installer](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg) ending in .dmg. GitHub’s Source code archives contain public documentation. The older Windows preview differs from this Mac guide.
 
 ### Why are earlier Claude chats missing?
 Check the active Claude account and organization. If the new account has no local history, follow the prompt to send a message first. Check the source date under [Switch account](accounts.md). Chats stored only on the web cannot be recovered from this Mac.

@@ -7,18 +7,18 @@
 
 <h1 align="center">AgentFerry</h1>
 
-<h3 align="center">Pick up with “Let’s do that.”</h3>
+<h3 align="center">Hit your Claude limit? Continue in Codex.</h3>
 
 <p align="center">Bring a local Claude chat into Codex, or take a Codex conversation back to Claude.</p>
 
 <p align="center">
-  <a href="https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg"><strong>Download Mac 0.7.6 ↓</strong></a> ·
+  <a href="https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg"><strong>Download Mac 0.7.6 ↓</strong></a> ·
   <a href="docs/en/start.md">Install</a> ·
   <a href="docs/en/README.md">Guide</a> ·
   <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-<p align="center"><sub>Apple silicon · macOS 13+ · Signed and notarized</sub></p>
+<p align="center"><sub>Apple silicon · macOS 13+ · Signed and notarized · <a href="https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg">Mirror on agentferry.app</a></sub></p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/0.7.6/en/switch.png">
@@ -96,7 +96,7 @@ These are local settings. Open the project in the assistant and ask for a sample
 - **Before and after a change**　[Back up and restore](docs/en/backup.md) · [Undo](docs/en/undo.md) · [FAQ](docs/en/faq.md)
 - **Account and help**　[Sign in and update](docs/en/settings.md) · [Plans](https://agentferry.app/pricing) · [Privacy](https://agentferry.app/privacy-en) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)
 
-[**Download for Mac 0.7.6**](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg) · [Illustrated guide](docs/en/README.md) · [Checksum and release notes](CHANGELOG.md) · [Website](https://agentferry.app/)
+[**Download for Mac 0.7.6**](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg) · [Illustrated guide](docs/en/README.md) · [Checksum and release notes](CHANGELOG.md) · [Website](https://agentferry.app/)
 
 Windows has an [early preview](https://downloads.agentferry.app/AgentFerry-Windows.zip) with different features and screens. AgentFerry is closed source. GitHub’s automatic Source code archives contain public documentation and cannot install the app.
 

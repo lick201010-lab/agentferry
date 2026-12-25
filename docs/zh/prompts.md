@@ -1,4 +1,4 @@
-[中文首页](../../README.zh-CN.md) · [使用手册](README.md) · [English](../en/prompts.md) · [下载 Mac 版 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
+[中文首页](../../README.zh-CN.md) · [使用手册](README.md) · [English](../en/prompts.md) · [下载 Mac 版 0.7.6](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg)
 
 # 保存经常用的一句话
 

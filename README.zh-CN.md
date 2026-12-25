@@ -7,18 +7,18 @@
 
 <h1 align="center">AgentFerry</h1>
 
-<h3 align="center">换个助手，接着说「就按刚才的来」。</h3>
+<h3 align="center">Claude 额度用完了？换 Codex 接着聊。</h3>
 
-<p align="center">在 Claude 和 Codex 之间双向复制本地对话。</p>
+<p align="center">把刚才的本地对话带到 Codex，原文保留。也能从 Codex 带回 Claude。</p>
 
 <p align="center">
-  <a href="https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg"><strong>下载 Mac 版 0.7.6 ↓</strong></a> ·
+  <a href="https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg"><strong>下载 Mac 版 0.7.6 ↓</strong></a> ·
   <a href="docs/zh/start.md">安装图解</a> ·
   <a href="docs/zh/README.md">使用手册</a> ·
   <a href="README.md">English</a>
 </p>
 
-<p align="center"><sub>Apple 芯片 · macOS 13 及以上 · 已签名并通过 Apple 公证</sub></p>
+<p align="center"><sub>Apple 芯片 · macOS 13 及以上 · 已签名并通过 Apple 公证 · <a href="https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg">官网备用下载</a></sub></p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/0.7.6/zh/switch.png">
@@ -96,7 +96,7 @@
 - **动手前后**　[备份与恢复](docs/zh/backup.md) · [撤销操作](docs/zh/undo.md) · [常见问题](docs/zh/faq.md)
 - **账号和帮助**　[登录与更新](docs/zh/settings.md) · [方案与价格](https://agentferry.app/pricing) · [隐私说明](https://agentferry.app/privacy) · [反馈问题](https://github.com/lick201010-lab/agentferry/issues/new/choose)
 
-[**下载 Mac 版 0.7.6**](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg) · [完整图文手册](docs/zh/README.md) · [校验值与更新记录](CHANGELOG.md) · [官网](https://agentferry.app/)
+[**下载 Mac 版 0.7.6**](https://github.com/lick201010-lab/agentferry/releases/download/v0.7.6/AgentFerry-Mac-0.7.6.dmg) · [完整图文手册](docs/zh/README.md) · [校验值与更新记录](CHANGELOG.md) · [官网](https://agentferry.app/)
 
 Windows 仅有[早期预览版](https://downloads.agentferry.app/AgentFerry-Windows.zip)，界面和功能与 Mac 版不同。AgentFerry 是闭源软件，GitHub 自动生成的 Source code 压缩包只含公开资料，不能安装应用。
 
