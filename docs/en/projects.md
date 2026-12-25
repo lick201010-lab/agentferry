@@ -1,25 +1,18 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/projects.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/projects.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Group chats from different assistants
+# Group work that has different names
 
-Suppose every Codex chat in your store folder belongs to the same project. Claude kept the checkout discussion in a general folder alongside unrelated work. You can group the folder and that one chat together.
+One assistant may use an entire folder for your bookstore, while another keeps a single relevant conversation in a much larger project. You can bring in just that conversation.
 
-1. Open **Projects**, click **+** above the list and enter **Spring Books**.
-2. Find the folder Codex used. Select the whole folder if every chat belongs to the store.
-3. Expand the folder Claude used. Select just the checkout chat, check your selection and click **Create**.
-4. Open **Spring Books** and check the assistant icons and chat titles. Grouping changes the list in AgentFerry. Your code stays in place and nothing goes to another assistant.
+1. Open the project you want to keep under **Projects**. Check the assistants and latest activity.
+2. Choose **Group related chats** below the chat list. Expand another project to select one chat. Select a whole project only if all its chats belong together.
 
-![New project lets you select a folder or individual chats](../images/en/newproject.png)
+![Expand a project to select individual conversations](../images/0.7.6/en/group.png)
 
-## Pick up where you left off
+3. Check the name and selection, then click **Group**. Look for both assistants in the resulting project. Use **Edit project group** to adjust it later.
 
-- Expand **Earlier** to see older projects. Review **Suggestions** if a chat still needs a home.
-- Press **⌘K**, type a title, choose a result with the arrow keys and press Return. Use ↑ and ↓ to switch chats in a list and **Esc** to dismiss search.
-- Choose **Continue** to get back to work. If the assistant opens at its home screen, use **Copy title** to find the original chat. To change assistants, choose [Hand off](handoff.md).
-- The circle beside a chat marks it complete. A chat count and a task checklist measure different things.
-
-![Three chats from Claude and Codex grouped under Spring Books](../images/en/expanded.png)
+Grouping changes how AgentFerry organizes records. To continue in another assistant, [switch assistants](handoff.md). Source files stay in their original folders.
 
 ---
 
-[← Install and try AgentFerry](start.md) · [User guide](README.md) · [Find and reopen a conversation →](find.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

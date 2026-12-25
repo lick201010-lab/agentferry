@@ -1,21 +1,17 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/usage.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/usage.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Read limits and set alerts
+# Read remaining quota
 
-1. Open **Agents → Usage**. Use **All** for a comparison or select one assistant.
-2. Read **5 hours** and **This week** separately. In the example, Codex has 74% left for the shorter window and 56% left for the week. They reset independently. Check the timestamp and period.
-3. **Local record** comes from recorded usage. An **Estimate** can drift. **No reading** means the value is unknown, so never assume zero or a full allowance.
+Open **Quota** in the sidebar. Match the assistant and account before comparing the time windows.
 
-![Codex shows two remaining limits while Claude has no reading yet](../images/en/limits.png)
+![Separate account rows with Unavailable when no reading exists](../images/0.7.6/en/quota.png)
 
-## When Claude shows a different number
+- Five-hour and weekly limits are separate. A weekly balance can remain even if the shorter window is exhausted.
+- “≈” means an estimate based on local records. **Unavailable** means there is no reading. It does not mean zero.
+- Other devices or accounts can show different results. Check the provider’s own usage view before deciding to switch.
 
-Click **Calibrate** and open the Claude usage page. Enter the percentage **used**. If Claude says 86% used this week, enter 86 under **Weekly used**. That corresponds to about 14% remaining. You can fill just one period. Choose **Done**. Use the provider’s reading when the two disagree.
-
-![Separate fields for five-hour and weekly usage](../images/en/calibrate.png)
-
-Open **…** on the Usage page for **Show assistants**, **Alerts**, **Layout** and **Log quota**. Hide assistants you rarely use, choose when to get a reminder or log a value manually. If an assistant has no reading, check its own usage screen first.
+To transfer work, see [Switch assistant](handoff.md).
 
 ---
 
-[← See what each assistant has installed](agents.md) · [User guide](README.md) · [Compare CLAUDE.md and AGENTS.md →](rules.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

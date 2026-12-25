@@ -1,27 +1,41 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/handoff.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/handoff.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Hand off work from Claude to Codex
+# Continue a Claude chat in Codex
 
-**Use this when the next assistant needs the current state and next task.** Desktop handoff requires Pro access. You can [try the example](connect.md) first. To bring several original conversations across, use [Copy chats](copy.md).
+Spring Books normally shows new releases first. This week there are none. You just worked out a solution with Claude and want Codex to implement it.
 
-1. Open **Projects → Spring Books**. Find **Add coupons to checkout** and choose **Hand off**. When Home already shows the right destination, **Hand off to Codex** can take you straight to the preview.
-2. Check the Claude conversation and the destination, Codex. Use the menus to change either one. If several folders are linked, check where the handoff note will go.
-3. Choose **Preview handoff**. Nothing has been written or sent at this point.
+> **You**<br>What if there are no new books this week?
+>
+> **Claude**<br>Show staff picks first. Leave no gap.
 
-<img src="../images/en/picker.png" width="468" alt="A Claude chat selected as the source and Codex as the destination">
+## Find the right conversation
 
-## What “Not sent yet” means
+1. Open **Projects → Spring Books**. Check **Last activity**. For an earlier conversation, open that specific row under **Chats**.
+2. Choose **Switch assistant** and select **Codex**. Read the source on the left and the destination on the right. The line under the button should say “Spring Books, Homepage book order”.
 
-<img src="../images/en/review.png" width="404" alt="The preview says that checkout accepts coupons and the expiry test is still open">
+![Claude on the left, Codex selected on the right, and the chat title below the action](../images/0.7.6/en/switch.png)
 
-Choose **Read full summary**. Could a teammate tell that coupons already work and the next task is the expiry test? Choose **Change** if you selected the wrong conversation.
+3. Keep **This chat** for your first transfer. To take more, [change the scope](copy.md). Let Codex finish any active tasks and save your work before choosing **Hand to Codex**. AgentFerry quits and reopens the receiving app.
+4. Wait for verification. Look for “1 chat copied to Codex”.
 
-4. Chat records are optional and off by default. Before using **Attach chat records**, check each record for private information.
-5. Choose **Copy and open Codex**. AgentFerry saves a note in the selected folder, usually `HANDOFF.md`. If that file exists, check the alternate filename shown. Review the note and attachments before committing project files.
-6. Check the project folder and input in Codex. If the input is empty, paste with **⌘V**. Review the message and send it yourself. You can add “Tell me where we left off before changing any files.”
+![One chat copied to Codex with the original retained](../images/0.7.6/en/copied.png)
 
-**Check the result.** Codex should be able to describe the working coupon flow and the missing test. Opening the window or copying the prompt alone does not confirm receipt.
+## Two rows have the same title. Which one do I open?
+
+Return to **Projects → Spring Books**. Both rows say “Homepage book order”. The Claude row holds the original. Open the **Codex** row to inspect the copy.
+
+![The same title under Claude and Codex in Spring Books](../images/0.7.6/en/both.png)
+
+Check the last exchange. “Leave no gap” is the detail you wanted to keep.
+
+![The local Codex copy in AgentFerry includes the last question and reply](../images/0.7.6/en/received.png)
+
+Now open the conversation in Codex. Try asking “With no new releases, what goes at the top of the homepage? Leave the code alone for now.” Check the answer before asking for changes. If messages are missing, keep both versions and [check the transfer](checkup.md).
+
+**Seeing “Write the note”?** That option prepares a brief to pass along. It does not put the original conversation in the other assistant. If a reply is in progress, let it finish and check again. Direct copying requires supported, readable local records.
+
+For the reverse trip, start with a Codex conversation and choose Claude. Handle attachments, running processes and source files separately.
 
 ---
 
-[← Find and reopen a conversation](find.md) · [User guide](README.md) · [Connect Claude Desktop and Codex →](connect.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

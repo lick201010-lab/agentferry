@@ -1,23 +1,18 @@
-[中文首页](../../README.zh-CN.md) · [使用手册](README.md) · [English](../en/settings.md)
+[中文首页](../../README.zh-CN.md) · [使用手册](README.md) · [English](../en/settings.md) · [下载 Mac 版 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# 登录会员、领试用、检查更新
+# 登录会员、更新和隐私设置
 
-点左下角齿轮打开 **设置**。只浏览本机项目时可以先不登录。Claude 和 Codex 账号分别由各自的助手管理。
+点左下角齿轮打开 **设置**。
 
-<img src="../images/zh/preferences.png" width="808" alt="设置顶部的登录入口、界面语言和助手连接检查">
+![语言、自动备份、云盘同步、账号与会员、应用更新和崩溃报告](../images/0.7.6/zh/settings.png)
 
-## 登录和会员
+- **账号与会员** 用于登录 AgentFerry 和查看方案。购买后请用结账时的邮箱登录。[查看方案](https://agentferry.app/pricing)
+- **应用更新 → 检查更新** 用来升级已有安装。如果下载中断，可重新[下载 Mac 安装包](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)。
+- **崩溃报告** 可以选「每次询问」「自动发送」或「不发送」。[查看隐私说明](https://agentferry.app/privacy)
+- **诊断与恢复** 下可以复制或导出诊断信息、从备份恢复或导入环境包。反馈问题前先删去个人路径、邮箱和对话内容。
 
-1. 点 **登录 / 注册**，按浏览器提示完成登录。买过专业版时，使用与结账时相同的邮箱。回到 App 核对左下角账号和会员状态。
-2. 新注册符合条件的账号可以领取 7 天试用。试用期间，左下角账号上方的 **反馈再领 7 天** 会显示开放时间。在试用最后 24 小时起可以提交反馈，符合条件时再领 7 天，每个账号、每台设备限一次。
-3. 登录后在设置里查看 **设备与账号管理**。如果付款后状态仍没变化，先核对邮箱和付款结果，检查网络，避免重复购买。当前权益和价格见[会员方案](https://agentferry.app/pricing)。AgentFerry 会员不含其他助手的订阅。
-
-## 界面和更新
-
-- **界面语言** 可选简体中文或 English。**检查连接** 用于[聊天面板](connect.md)。
-- 在 **备份与更新** 查看版本，点 **检查更新**。如果启用自动更新，新版本下载后会在退出时安装。先保存工作，重新打开再核对版本。
-- 登录、更新遇到连接问题，先打开 **帮助与反馈 → 网络诊断**。反馈时隐藏个人信息。
+要更换 Claude 登录账号，先去 Claude 完成登录，再[找回旧对话](accounts.md)。
 
 ---
 
-[← 读懂体检结果，处理需要关注的项目](checkup.md) · [使用手册](README.md) · [常见问题与故障排查 →](faq.md)
+[回到图文手册](README.md) · [反馈问题](https://github.com/lick201010-lab/agentferry/issues/new/choose)

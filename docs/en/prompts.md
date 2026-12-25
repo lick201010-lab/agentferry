@@ -1,25 +1,19 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/prompts.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/prompts.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Save prompts and turn them into a skill
+# Save a reusable prompt
 
-Start with a check you repeat every time the checkout page changes.
+Choose an assistant under **Rules & skills**, expand **Prompts → Manage Prompts** and click **New prompt**. Try this example.
 
-1. Go to **Agents → Prompts → ＋ New**. Use `checkout-review` for the name and “Check the message and final price for an expired coupon” for the prompt.
-2. Expand **Tags** to choose a category. You can also add a **New tag** from the list. Leave installation set to **Local only** and click **Save locally**.
+![A title, command and prompt ready to save](../images/0.7.6/en/edit.png)
 
-![The new prompt form has a name, text, tags and an optional installation target](../images/en/create.png)
+- Title — Reading list
+- Command — reading-list
+- Prompt — Recommend three books. Give one reason for each.
 
-3. Next time, click **Copy** beside the prompt. Paste into a chat and review before sending. For direct access in an assistant, choose **Install to**, select an available destination and confirm.
-4. After installation, look up the name in a new chat in that assistant. Locally saved prompts are always available to copy from AgentFerry.
+Click **Save** and find the prompt in the list. Choose **Edit** to revise it. Where supported, click **Install** to make it available in the selected assistant. **Remove from assistant** keeps the local template.
 
-![Filter by tag and copy or install an individual prompt from the list](../images/en/prompts.png)
-
-## Combine several checks into a skill
-
-Click **Select**, choose a test plan, a checkout check and a mobile layout check, then click **Make a skill**. Give it a name and explain when to use it. Use the arrows to order the steps. Pick the destination, choose **Create skill** and verify the result under [Skills](skills.md).
-
-Keep passwords, customer information and project-confidential details out of reusable prompts.
+![A saved template with Edit and Install](../images/0.7.6/en/prompts.png)
 
 ---
 
-[← Review and install missing skills](skills.md) · [User guide](README.md) · [Copy rules and skills between assistants →](environment.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

@@ -1,32 +1,19 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/rules.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/rules.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Compare CLAUDE.md and AGENTS.md
+# Compare project rules across Claude and Codex
 
-You can view and edit individual rule files for free. **Appending project rules across assistants requires Pro access.**
+1. In **Rules & skills**, choose the project in the top-right menu. Choose **Assistant defaults** for general instructions. Check the scope before editing.
+2. Select **Claude → Rules** and expand it. Here, the short review requirement belongs to Spring Books. Select **Codex** to read its rules for the same project.
 
-Spring Books requires a regression test for every coupon change. Claude has the instruction in its project file. Codex is missing it. Decide whether both assistants should follow it.
+![Claude rules for Spring Books expanded](../images/0.7.6/en/rules.png)
 
-1. Open **Agents → Rules**. Scroll to **Projects**, find Spring Books and click **Compare** next to **The two files differ**.
-2. Read the source and the proposed destination. This instruction comes from `CLAUDE.md` and would go into Codex’s `AGENTS.md`.
-3. To share it, select **Append to Codex**, check the wording and count, then click **Append 1 rule**. For an intentional difference, choose **Keep separate**.
-4. Compare again and inspect the project file. If you use Git, review the diff for duplicate or contradictory instructions before committing.
+3. Choose **Manage Rules**. Check the filename first. Claude uses CLAUDE.md and Codex uses AGENTS.md. Edit the relevant lines and click **Save rules**. Use **History** when available to restore an earlier version.
+4. Reopen the project in the assistant and confirm that it loaded the rule. **Configured** reports what is on disk.
 
-![The project comparison shows a coupon test rule from Claude and a choice to append it to Codex](../images/en/compare.png)
+![Check the assistant, project and filename before saving](../images/0.7.6/en/rule-edit.png)
 
-## One folder or every project?
-
-Files under **Projects** apply to the corresponding folder. **Review additions** and **Rule files** at the top concern global instructions. Keep bookstore-specific requirements in the bookstore folder.
-
-## Restore a previous version
-
-Open the rule file and check **Versions** in the editor. Save any recent edits you want to keep, then choose **Restore** next to the right timestamp. Check the contents again. If `CLAUDE.md` only points to `AGENTS.md`, use **Open AGENTS.md** to inspect the shared instructions.
-
-## Convert a rule file
-
-Choose **Convert rules**, select a supported direction such as Cursor → Claude Code, then choose the file and read the preview. Conversion handles always-on rules and leaves the original unchanged. Review conditional instructions separately.
-
-![The rule converter shows the direction and a file picker](../images/en/convert.png)
+To add instructions missing from another assistant, see [Fill missing rules and skills](environment.md).
 
 ---
 
-[← Read limits and set alerts](usage.md) · [User guide](README.md) · [Review and install missing skills →](skills.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

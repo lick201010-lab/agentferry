@@ -1,29 +1,21 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/package.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/package.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Move conversations with a sync package
+# Move chats to a new computer
 
-A sync package works for a one-time move without a shared cloud folder. **Move the project source files separately.** Check that both computers can run a compatible AgentFerry build and the receiving assistant.
+**Copy project folders separately.** A chat package carries conversations. Transfer code, images and other project files yourself. Keep the originals on the old Mac.
 
-<img src="../images/en/computers.png" width="568" alt="Choose Sync package, then pick the computer you are using">
+![Choose the role of each computer](../images/0.7.6/en/computer.png)
 
-## Export on the old computer
+1. On the source Mac choose **Home → Switch computer → Old computer**. Check the scope below the action for the local Claude and Codex chats you want.
+2. Set a file password and choose **Pack**. Check the count and any skipped chats. Transfer the .cmpkg file from the desktop and keep the password separate.
 
-1. Go to **Home → New computer → Sync package → Old computer · Export**.
-2. Select **Conversations** and the source account. Check the chats you want to take and read the count at the bottom.
-3. Enable **Protect this file with a password** and keep the password safe. Choose **Export**, then transfer the `.cmpkg` file to the new computer. Store the password separately.
+![Check scope and set a file password](../images/0.7.6/en/pack.png)
 
-![Export screen with conversation filters, selection count and password protection](../images/en/export.png)
+3. Prepare the project folders and assistants on the new Mac. Choose **Home → Switch computer → New computer**. Select or drop the package and enter the original file password. Resolve any missing folder warnings.
+4. Check the missing chats and click **Import** when ready. Wait for verification and check the latest reply in the target assistant. If everything is already there, skip the import.
 
-## Import on the new computer
-
-1. Go to the same screen and choose **New computer · Import**. Check the assistant and account next to **Import to**.
-2. Drop the file into the window or click to choose it. If prompted, enter the export password. Review the contents and project locations before confirming.
-3. Open the receiving assistant and check the titles and final messages. Keep the originals and the package until you finish checking.
-
-![The destination account appears above the drop area for the package](../images/en/import.png)
-
-To transfer chats for the same Claude account regularly through a shared folder, see [Cloud sync](cloud.md).
+For recurring transfers of Claude chats, see [Cloud sync](cloud.md).
 
 ---
 
-[← Copy conversations to another assistant](copy.md) · [User guide](README.md) · [Transfer Claude chats through a cloud folder →](cloud.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

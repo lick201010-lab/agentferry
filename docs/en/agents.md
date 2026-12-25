@@ -1,23 +1,13 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/agents.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/agents.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# See what each assistant has installed
+# Find an assistant and its work
 
-Open **Agents → All agents** and find Claude or Codex. Each row represents one assistant.
+- Open **Projects** to see which assistants contributed. Each row lists assistants and recent activity. Open the project to check individual chats.
+- For configuration, open [Rules & skills](rules.md) and choose Claude, Codex or **Assistants**.
+- For usage, open [Quota](usage.md) in the sidebar. Available local data varies by assistant.
 
-![Agent list showing account or usage details, chat connection, rules, skills and prompts](../images/en/agents.png)
-
-| Question | Where to look |
-|---|---|
-| Which account or how much usage is left? | Start under the name. See [Usage](usage.md) for separate time windows. |
-| Can I use it from a chat? | If it says **Chat · Not connected**, see [Connect assistants](connect.md). |
-| Do the rules match? | Equal counts can hide different instructions. [Compare the files](rules.md). |
-| What does 2/3 mean? | In this example the assistant has two of three skills. [Check the missing skill](skills.md). |
-| Why are there zero prompts? | Locally saved prompts may still need to be [installed](prompts.md) for this assistant. |
-
-Choose **Review** to check the proposed additions. Select only what you need. To specify a source and a destination, use [Sync rules & skills](environment.md).
-
-Expand **more supported agents** to see other tools. Support varies by feature. Check the destinations listed for each task, especially chat transfer, usage reporting and interactive panels.
+![Spring Books lists both Claude and Codex](../images/0.7.6/en/projects.png)
 
 ---
 
-[← Transfer Claude chats through a cloud folder](cloud.md) · [User guide](README.md) · [Read limits and set alerts →](usage.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

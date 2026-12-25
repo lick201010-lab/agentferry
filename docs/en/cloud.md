@@ -1,18 +1,17 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/cloud.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/cloud.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Transfer Claude chats through a cloud folder
+# Transfer Claude chats using your cloud drive
 
-**Cloud sync requires Pro access and works with the current Claude account only.** You start both the upload and the import. To change accounts, use [Switch accounts](accounts.md). To choose another assistant, see [Sync packages](package.md).
+Open **Settings → Cloud sync → View** from the bottom-left gear. Use this when both computers sync the same folder. This feature requires an eligible plan.
 
-1. On the old computer open **Home → New computer → Cloud sync → Set up cloud folder**. If already configured, choose **View uploads and imports**.
-2. Click **Choose folder**. Use a dedicated folder that your own cloud drive makes available on both computers. Avoid publicly shared folders. Set and securely store a sync password.
-3. Check the outgoing count and start the upload. Wait for the cloud drive app to finish syncing the files.
-4. On the new computer choose the same cloud folder and use the same sync password. Review incoming records and start the import. Open Claude and check a recent conversation.
+![Choose the same synced folder on both Macs](../images/0.7.6/en/cloud.png)
 
-![Cloud sync starts with a folder for the current Claude account](../images/en/cloud.png)
+1. Use a private folder you control. Connect both computers with the same password and keep it separately.
+2. Choose **Upload** on the source Mac. Wait for your cloud client to finish syncing, then click **Download** on the other Mac.
+3. Check the latest messages. Verify the Claude account on each Mac and avoid folders shared with others.
 
-**Nothing available to import?** Check the Claude account, folder and local availability of the files on both computers. Once the cloud drive finishes, you still need to import the records in AgentFerry. Never post your sync password in an issue or support message.
+To include Codex conversations, use [Switch computer](package.md).
 
 ---
 
-[← Move conversations with a sync package](package.md) · [User guide](README.md) · [See what each assistant has installed →](agents.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

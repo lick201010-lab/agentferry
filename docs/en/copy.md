@@ -1,21 +1,17 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/copy.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/copy.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Copy conversations to another assistant
+# Choose one chat or a batch
 
-**Free includes three conversations copied between assistants each month.** Pro removes this monthly limit.
+**Home → Switch assistant** starts with the latest conversation. Click the project and chat title below the action to change the scope.
 
-Use **Home → Copy chats** to keep copies of conversations in another assistant. For a short summary of where to pick up, use a [handoff](handoff.md).
+![This chat and All chats above the project list](../images/0.7.6/en/scope.png)
 
-1. Read the two sides first. Pick the source assistant and account on the left, and the receiving assistant on the right. The example goes from Claude to Codex.
-2. Open the conversation list. Choose **Select none** to clear the initial selection. Select a project, or expand it to pick individual chats. Compare folders and titles if two projects share a name.
-3. Check the count and the destination on the button. Try one chat first. Choose **Copy to Codex**. If asked to close an assistant, save your work before quitting it.
+- **This chat** keeps the transfer focused. For an older thread, open it from the project first.
+- **All chats** lets you select projects. Review the names and counts before including unrelated work.
+- Free includes three direct chat copies per month. Each conversation counts. Reduce the selection or wait for the monthly reset if needed.
 
-![The copy list groups Claude chats by project, with Codex as the destination](../images/en/copy.png)
-
-AgentFerry makes a backup before copying. Check the success count, then open a copied chat by title and read its last message. For a partial failure, check the reason and choose **Retry failed items** to avoid repeating the successful copies.
-
-To bring over instructions or workflows, choose [Sync rules & skills instead](environment.md). Check [Undo history](undo.md) for available recovery actions.
+Check the last messages in the destination. If both copies have new replies, keep both and review them. If only part of a batch completes, check how many were copied before retrying the rest. [Walk through a transfer](handoff.md)
 
 ---
 
-[← Keep your chats when switching Claude accounts](accounts.md) · [User guide](README.md) · [Move conversations with a sync package →](package.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

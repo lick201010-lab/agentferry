@@ -1,43 +1,22 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/faq.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/faq.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Frequently asked questions and troubleshooting
+# Troubleshooting
 
-## Installation, accounts and membership
+### Which file should I download?
+Use the [Mac installer](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg) ending in .dmg. GitHub’s Source code archives contain public documentation. The older Windows preview differs from this Mac guide.
 
-**Which GitHub file should I download?** [Download Mac 0.7.2 directly](https://downloads.agentferry.app/AgentFerry-Mac-0.7.2.dmg). You need Apple silicon and macOS 13 or later. GitHub’s automatic Source code archives contain public repository materials such as guides and screenshots. They cannot install AgentFerry.
+### Why are earlier Claude chats missing?
+Check the active Claude account and organization. If the new account has no local history, follow the prompt to send a message first. Check the source date under [Switch account](accounts.md). Chats stored only on the web cannot be recovered from this Mac.
 
-**Is Windows available?** The Windows build of 0.7.2 is still in testing. Older previews do not match this guide. Check [Releases](https://github.com/lick201010-lab/agentferry/releases) for availability.
+### The copy finished but messages differ. What now?
+Keep both copies. [Check the last reply and skipped counts](checkup.md). If the assistant is writing, let it finish before you check again. Avoid cleaning up originals while retrying.
 
-**Why do I still see Free after paying?** Check the payment status and make sure you signed in to AgentFerry with your checkout email. Return to the app, check your account and connection, and avoid paying twice. [Membership help](settings.md)
+### Why did grouping leave the other assistant without a transcript?
+[Grouping](projects.md) organizes your view. [Switch assistant](handoff.md) copies supported conversations. “Write the note” prepares a brief.
 
-## Projects and handoffs
-
-**Can I group chats with different project names?** [Create a project](projects.md), include a whole folder from one assistant and select individual chats from the other. The original folders stay in place.
-
-**Can I export my entire web account?** These workflows use local records from supported assistants. For web-only conversations, check the provider’s export options. Exported files may be incompatible with AgentFerry.
-
-**Handoff, copy or backup?** [Hand off](handoff.md) when the next assistant needs a concise update. [Copy chats](copy.md) to retain several conversations in another assistant. [Back up](backup.md) to recover records later. Save project source files separately.
-
-**No panel in chat?** First open the example under [Connect assistants](connect.md). After setup, restart the client, ask it to list AgentFerry tools in a new chat and check the connection. If tools work but the card is missing, [open the local panel](chat.md).
-
-**Does “waiting” mean the other assistant received it?** The summary is awaiting pickup. Under the same macOS user on that Mac, ask the destination to “Use AgentFerry to pick up my last project.” Check for a previous pickup, withdrawal or expiration after 24 hours.
-
-## Data and settings
-
-**Only a title or an unavailable conversation?** Pause and preserve your files. Check the previous account, local backups and original project directory. A title alone cannot reconstruct missing messages. [Account checks](accounts.md)
-
-**My drive finished syncing. Where are my chats?** Verify the Claude account, sync folder and locally downloaded files. [Import manually](cloud.md) on the new computer. For a `.cmpkg` file choose [Import package](package.md).
-
-**Why compare rules if the counts match?** Counts can hide different wording and scope. [Compare the two project files](rules.md) to see the individual requirements.
-
-**Why does usage differ from the provider?** Check the account, period, timestamp and whether you are reading used or remaining capacity. 86% used means 14% remaining. [Calibrate estimates](usage.md) and consult the provider for missing readings.
-
-## Get help
-
-[Report a bug or suggest an improvement](https://github.com/lick201010-lab/agentferry/issues/new/choose). GitHub issues are public. Include the OS and AgentFerry versions, the page and steps, and what you expected and saw. Share only the necessary redacted area of a screenshot.
-
-Leave out email addresses, order numbers, full paths, chat content, configuration files, raw logs, passwords, verification codes, keys, packages and backups. For account or order support, use **Settings → Help and feedback → Email**. [Privacy policy](https://agentferry.app/privacy-en)
+### How do I undo a change or report a problem?
+Check [Undo history](undo.md) and [backups](backup.md). If needed, [open an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose) with the version, steps, expected result and actual result. Leave out raw chats, account details, keys and full diagnostics.
 
 ---
 
-[← Sign in, manage a trial and check for updates](settings.md) · [User guide](README.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

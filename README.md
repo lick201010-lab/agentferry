@@ -1,64 +1,103 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg">
-    <img src="assets/mark-light.svg" width="64" alt="AgentFerry">
+    <img src="assets/mark-light.svg" width="56" alt="AgentFerry">
   </picture>
 </p>
 
 <h1 align="center">AgentFerry</h1>
 
-<p align="center"><strong>Pick up in Codex where Claude left off</strong></p>
+<h3 align="center">Pick up with “Let’s do that.”</h3>
+
+<p align="center">Bring a local Claude chat into Codex, or take a Codex conversation back to Claude.</p>
 
 <p align="center">
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="docs/en/README.md">User guide</a> ·
-  <a href="docs/en/faq.md">FAQ</a> ·
-  <a href="CHANGELOG.md">What's new</a>
+  <a href="https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg"><strong>Download Mac 0.7.6 ↓</strong></a> ·
+  <a href="docs/en/start.md">Install</a> ·
+  <a href="docs/en/README.md">Guide</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-<p align="center">
-  <a href="https://downloads.agentferry.app/AgentFerry-Mac-0.7.2.dmg"><strong>Download for Mac · 0.7.2</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://agentferry.app/">Website</a>
-</p>
+<p align="center"><sub>Apple silicon · macOS 13+ · Signed and notarized</sub></p>
 
-AgentFerry groups chats from your coding assistants by project on your Mac. Reopen the original conversation, or choose another assistant and preview what it will receive.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/0.7.6/en/switch.png">
+  <img src="docs/images/0.7.6/en/demo.webp" width="100%" alt="Open Spring Books in AgentFerry, select Codex, then copy and verify a Claude chat">
+</picture>
 
-![Spring Books on Home with the latest Claude chat and a Hand off to Codex button](docs/images/en/home.png)
+<p align="center"><sub>11s demo · wait shortened</sub> · <a href="docs/en/handoff.md">Step-by-step guide →</a></p>
 
-## From Claude to Codex
+## Did the last detail make it?
 
-Claude added coupons to the Spring Books checkout. You want Codex to test what happens when a coupon expires.
+You’re building the homepage for Spring Books. You and Claude have finally settled on a layout. Then you think of one last question.
 
-1. Open the project and select the Claude conversation **Add coupons to checkout**.
-2. Choose Codex and preview the handoff. To explore with sample data, try **Agents → Connect assistants → Try example**.
-3. Review the note and send the prompt in Codex. You can group both conversations in the same project.
+> **You**<br>What if there are no new books this week?
+>
+> **Claude**<br>Show staff picks first. Leave no gap.
 
-<img src="docs/images/en/review.png" width="404" alt="The handoff preview shows that checkout accepts coupons and the expiry test is still open">
+You hit your Claude limit just as you’re ready to build. How much of that conversation will you have to explain to Codex?
 
-[Follow the desktop walkthrough](docs/en/handoff.md) · [Hand off from inside a chat](docs/en/chat.md)
+In AgentFerry, open **Spring Books → Switch assistant** and choose **Codex**. Look for “Homepage book order” under the button. Let any active Codex tasks finish, then click **Hand to Codex**. AgentFerry quits and reopens Codex.
 
-## Pick a task
+![Spring Books lists Homepage book order under Claude and Codex. The last reply still says to put staff picks first and leave no gap.](docs/images/0.7.6/en/both.png)
 
-| I want to… | How to do it |
-|---|---|
-| Get started | [Install](docs/en/start.md) · [Group chats by project](docs/en/projects.md) · [Find a conversation](docs/en/find.md) |
-| Check remaining usage | [See my assistants](docs/en/agents.md) · [Read limits and calibrate](docs/en/usage.md) |
-| Use the project panel in chat | [Connect Claude Desktop and Codex](docs/en/connect.md) · [Hand off and inspect a repository](docs/en/chat.md) |
-| Keep chat history | [Switch Claude accounts](docs/en/accounts.md) · [Copy chats](docs/en/copy.md) |
-| Move to another computer | [Use a sync package](docs/en/package.md) · [Use my cloud drive](docs/en/cloud.md) |
-| Share project instructions | [Compare CLAUDE.md and AGENTS.md](docs/en/rules.md) · [Copy rules and skills](docs/en/environment.md) |
-| Reuse a workflow | [Manage skills](docs/en/skills.md) · [Save prompts and build a skill](docs/en/prompts.md) |
-| Check and recover data | [Checkup](docs/en/checkup.md) · [Backup and restore](docs/en/backup.md) · [Undo history](docs/en/undo.md) |
-| Sign in, try Pro or update | [Account and settings](docs/en/settings.md) · [Plans](https://agentferry.app/pricing) |
+Open the **Codex** row and look for “Leave no gap.” Once you see it, your next message can be this short.
 
-## Availability and data
+> **You**<br>Let’s do that. Add a test for a week with no new releases, too.
 
-- **Mac** requires Apple silicon and macOS 13 or later. The installer is signed and has passed Apple notarization. [Verify the installer and version](CHANGELOG.md).
-- **Windows** is in testing. Check [Releases](https://github.com/lick201010-lab/agentferry/releases) for availability.
-- **Data** comes from local records in supported assistants. Handoffs, chat copies and cloud transfers include different material. Connected chat providers may process tool results. Back up source files separately. [Privacy policy](https://agentferry.app/privacy-en)
-- **Screenshots** show 0.7.2 with fictional data. Pro handoff screens come from a test setup of the same version. Features vary by assistant. Desktop handoff requires Pro access.
+[Read the copied chat](docs/en/handoff.md) · [Take more than one conversation](docs/en/copy.md) · [Undo a copy](docs/en/undo.md)
 
-[User guide](docs/en/README.md) · [FAQ](docs/en/faq.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)
+Free includes **three direct chat copies per month**. Direct copying starts with the latest supported chat. If you see “Write the note”, that option prepares a brief. Handle active tasks, attachments and source files separately.
 
-<sub>AgentFerry is closed-source. This repository contains public guides, release notes and the issue tracker. GitHub’s automatic Source code archives cannot install the app. Names and logos belong to their respective owners.</sub>
+## Where did you leave off?
+
+On first launch, click **Find my projects**. Home shows earlier chats that may need restoring, or your most recent project. If you’re sticking with Claude, click **Continue in Claude**.
+
+![Home with recent work and options for switching accounts, assistants and computers](docs/images/0.7.6/en/home.png)
+
+### New Claude account. Where’s yesterday’s work?
+
+Sign in to your new account in Claude, then open **Home → Switch account**. Check the earlier account and date on the left and the receiving account on the right. Click the project name below the button to see what’s included.
+
+Let Claude finish replying before you choose **Restore to this account**. If any chats cannot be verified, keep the originals and backups. A local scan cannot recover chats that exist only on the web.
+
+[Recover earlier chats](docs/en/accounts.md) · [Check that the last few messages arrived](docs/en/checkup.md)
+
+### Your code made it to the new Mac. What about the chats?
+
+Choose **Switch computer → Old computer**, select your chats and set a file password. Take the package and your project folders to the new Mac. Choose **Switch computer → New computer** to import. **A chat package does not contain your source files.**
+
+[What to do on each Mac](docs/en/package.md) · [Use your cloud drive for recurring Claude transfers](docs/en/cloud.md)
+
+### “Spring Books” and “Homepage redesign” are the same project
+
+Open Spring Books in **Projects** and choose **Group related chats**. If only one chat in the other project belongs to the bookstore, expand it and select just that chat. Leave everything else where it is.
+
+| Bring related work together | Clear out clutter |
+| --- | --- |
+| [![Select individual chats inside a project](docs/images/0.7.6/en/group.png)](docs/en/projects.md) | [![Three categories to review before removing anything](docs/images/0.7.6/en/clean.png)](docs/en/clean.md) |
+| [Group projects](docs/en/projects.md) to view them together. Use [Switch assistant](docs/en/handoff.md) to copy a transcript. | [Clean up](docs/en/clean.md) suggests duplicates, empty chats and unanswered messages. You choose what goes. Project files stay put. |
+
+## How often do you have to say “Keep reviews under 120 words”?
+
+Save it as a **project rule** for Spring Books so the limit stays out of your other projects. Choose the project under **Rules & skills**, then switch between Claude and Codex to see which assistant still needs that instruction.
+
+![Spring Books with the 120-word review rule expanded for Claude](docs/images/0.7.6/en/rules.png)
+
+- **An instruction that should stick**, like the word limit, belongs in [Rules](docs/en/rules.md). [Check what the other assistant is missing](docs/en/environment.md).
+- **A workflow you repeat**, like reading a synopsis, picking a highlight and drafting a review, belongs in [Skills](docs/en/skills.md).
+- **A line you’ll want again**, like “Recommend three books. Give one reason for each,” makes a useful [prompt](docs/en/prompts.md).
+
+These are local settings. Open the project in the assistant and ask for a sample review to check that the rule took effect.
+
+## Quick links
+
+- **Find your work**　[Search chats](docs/en/find.md) · [Find an assistant](docs/en/agents.md) · [Remaining quota](docs/en/usage.md) · [Pass a brief in chat](docs/en/chat.md)
+- **Before and after a change**　[Back up and restore](docs/en/backup.md) · [Undo](docs/en/undo.md) · [FAQ](docs/en/faq.md)
+- **Account and help**　[Sign in and update](docs/en/settings.md) · [Plans](https://agentferry.app/pricing) · [Privacy](https://agentferry.app/privacy-en) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)
+
+[**Download for Mac 0.7.6**](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg) · [Illustrated guide](docs/en/README.md) · [Checksum and release notes](CHANGELOG.md) · [Website](https://agentferry.app/)
+
+Windows has an [early preview](https://downloads.agentferry.app/AgentFerry-Windows.zip) with different features and screens. AgentFerry is closed source. GitHub’s automatic Source code archives contain public documentation and cannot install the app.
+
+<sub>Recorded in an isolated Mac 0.7.6 demo with fictional projects, accounts and messages. The demo simulates quitting and reopening assistants.</sub>

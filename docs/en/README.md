@@ -1,57 +1,54 @@
-[Overview](../../README.md) · [简体中文](../zh/README.md) · [Release notes](../../CHANGELOG.md)
+[Home](../../README.md) · [简体中文](../zh/README.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# AgentFerry User guide
+# AgentFerry illustrated guide
 
-New here? Start with [installation](start.md). Halfway through a project in Claude? See [how to pick up the work in Codex](handoff.md).
+**Where do you want the next reply to appear?**
 
-| What should carry over? | Choose a workflow |
-|---|---|
-| Progress, decisions and the next step | [Desktop handoff](handoff.md) or [handoff in chat](chat.md) |
-| Existing conversations | [Copy chats](copy.md) or [switch Claude accounts](accounts.md) |
-| Chats on another computer | [Sync package](package.md) or [cloud folder](cloud.md) |
-| Instructions and workflows | [Copy rules and skills](environment.md) |
+- Still in Claude, on a new account → [Recover earlier chats](accounts.md)
+- In Codex, after working out the details with Claude → [Bring the conversation along](handoff.md)
+- On the Mac you just unpacked → [Take your chats with you](package.md)
 
-Screenshots show Mac 0.7.2 with a fictional bookstore and sample accounts. Pro handoff screens come from a test setup of the same version. Available actions depend on your assistants, system and plan.
+First time here? [Install the app](start.md), then look below your most recent project for these three options.
 
-## Get started
+![Choose what to do on Home](../images/0.7.6/en/home.png)
 
-- [Install and try AgentFerry](start.md)
-- [Group chats from different assistants](projects.md)
-- [Find and reopen a conversation](find.md)
+## First steps
 
-## Hand off work
+- [Install and open AgentFerry](start.md)
+- [Find an earlier conversation](find.md)
+- [Group work that has different names](projects.md)
+- [Find an assistant and its work](agents.md)
 
-- [Hand off work from Claude to Codex](handoff.md)
-- [Connect Claude Desktop and Codex](connect.md)
-- [Send a handoff from chat](chat.md)
+## Continue your work
 
-## Move chat history
+- [Continue a Claude chat in Codex](handoff.md)
+- [Choose one chat or a batch](copy.md)
+- [Recover chats after changing Claude accounts](accounts.md)
+- [Check whether a chat arrived](checkup.md)
+- [Move chats to a new computer](package.md)
+- [Transfer Claude chats using your cloud drive](cloud.md)
 
-- [Keep your chats when switching Claude accounts](accounts.md)
-- [Copy conversations to another assistant](copy.md)
-- [Move conversations with a sync package](package.md)
-- [Transfer Claude chats through a cloud folder](cloud.md)
+## Organize and protect
 
-## Manage assistants
+- [Clean up chats or archive projects](clean.md)
+- [Back up and restore](backup.md)
+- [Undo a recent action](undo.md)
 
-- [See what each assistant has installed](agents.md)
-- [Read limits and set alerts](usage.md)
-- [Compare CLAUDE.md and AGENTS.md](rules.md)
-- [Review and install missing skills](skills.md)
-- [Save prompts and turn them into a skill](prompts.md)
-- [Copy rules and skills between assistants](environment.md)
+## Assistant settings
 
-## Protect and check your work
+- [Compare project rules across Claude and Codex](rules.md)
+- [Enable or disable a skill](skills.md)
+- [Save a reusable prompt](prompts.md)
+- [Fill missing rules and skills](environment.md)
+- [Read remaining quota](usage.md)
 
-- [Back up and restore selected items](backup.md)
-- [Undo an import or restore](undo.md)
-- [Read a checkup and decide what to fix](checkup.md)
+## More help
 
-## Account and help
-
-- [Sign in, manage a trial and check for updates](settings.md)
-- [Frequently asked questions and troubleshooting](faq.md)
+- [Sign in, update and choose privacy settings](settings.md)
+- [When do I need a chat connection?](connect.md)
+- [Pass a brief inside a connected chat](chat.md)
+- [Troubleshooting](faq.md)
 
 ---
 
-[Download Mac 0.7.2](https://downloads.agentferry.app/AgentFerry-Mac-0.7.2.dmg) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)
+<sub>For Mac 0.7.6. The Spring Books screenshots use fictional data and simulate quitting and reopening assistants. Available actions depend on your assistant and plan.</sub>

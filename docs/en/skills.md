@@ -1,20 +1,17 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/skills.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/skills.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Review and install missing skills
+# Enable or disable a skill
 
-You can inspect installed skills first. Applying skills across assistants or replacing a skill requires Pro access.
+In **Rules & skills**, select an assistant and open **Skills → Manage Skills**. Check the assistant name at the top, then find a skill such as book-review.
 
-Suppose Claude has a skill for checking keyboard access and text contrast and you also want it in Codex. Open **Agents → Skills**, expand a category and find the `accessibility` row.
+![The book-review skill is active and offers Disable](../images/0.7.6/en/skills.png)
 
-![Skills grouped by purpose, with installation status across assistants](../images/en/detail.png)
+- **Disable** means the skill is enabled. Click it and the action changes to **Enable**.
+- Skills are assistant-wide. Disabling one can affect other projects in the same assistant.
+- If another assistant lacks a skill, check [Fill missing rules and skills](environment.md).
 
-1. Follow the row to the destination column to check a single skill. For a complete list, click **Review missing skills**.
-2. In **Review skill installs**, check the destination and select only what you need. If versions differ, choose a trusted source version.
-3. Review the instructions, scripts and destination before approving. Stop if the source is unfamiliar or the folder needs permissions you did not expect.
-4. Return to the category and check the destination column. If the receiving assistant still cannot find the skill, reopen it and start a fresh chat.
-
-**Have your own workflow?** [Combine saved prompts into a skill](prompts.md). Individual prompts stay in the Prompts view.
+Open a fresh chat in the target assistant to verify availability. Enable only skills you trust.
 
 ---
 
-[← Compare CLAUDE.md and AGENTS.md](rules.md) · [User guide](README.md) · [Save prompts and turn them into a skill →](prompts.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

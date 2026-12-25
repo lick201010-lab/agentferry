@@ -1,30 +1,19 @@
-[中文首页](../../README.zh-CN.md) · [使用手册](README.md) · [English](../en/start.md)
+[中文首页](../../README.zh-CN.md) · [使用手册](README.md) · [English](../en/start.md) · [下载 Mac 版 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# 安装和第一次使用
+# 安装和第一次打开
 
-**Mac 版 0.7.2** 适用于 Apple 芯片的 Mac，系统要求 macOS 13 或更高版本。点苹果菜单里的「关于本机」查看芯片和系统版本。
+1. [下载 Mac 版 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)。在苹果菜单的「关于本机」查看芯片和系统版本。需要 Apple 芯片和 macOS 13 或以上。
+2. 双击下载好的 .dmg，打开 **Install AgentFerry**。安装后从「应用程序」启动 AgentFerry。已有旧版可以直接在左下角齿轮里点 **检查更新**。
+3. 点 **查找我的项目**。第一次可以先看列表，不必恢复、复制或清理任何内容。
 
-1. [下载 Mac 安装包](https://downloads.agentferry.app/AgentFerry-Mac-0.7.2.dmg)，打开后运行 **Install AgentFerry**。首次启动按界面指引进入首页。
-2. 想先用中文，点左下角齿轮，在 **Interface language** 选择 **简体中文**。
-3. 打开「项目」。如果你用 Claude 或 Codex 在这台电脑做过项目，点开一个熟悉的名字，对照上次的对话标题。初次使用无需先搬家。
-4. 还没有本机对话？打开 **助手 → 连接助手 → 试用示例**。点「换助手」试一遍。这个示例不会发送内容，也不会读取你的项目。
+![第一次打开时的「查找我的项目」](../images/0.7.6/zh/welcome.png)
 
-![首页显示最近的项目、交给 Codex 和三个数据操作入口](../images/zh/home.png)
+**首页怎么和截图不同？** 如果发现旧账号对话，首页会优先提示恢复。还没核对好账号，可以选 **以后再说**，回到最近项目。点项目名看记录，点 **在 Claude 继续** 则会打开原来的助手。
 
-## 在首页选对入口
+![最近项目和首页的三个入口](../images/0.7.6/zh/home.png)
 
-| 我想做什么 | 从哪里开始 |
-|---|---|
-| 继续同一个项目 | 点项目名，找到对话后点「接着做」 |
-| 让另一位助手接着做 | [先预览交接说明](handoff.md) |
-| 在另一位助手里保留多段聊天 | [批量复制对话](copy.md) |
-| 只换 Claude 登录账号 | [换了账号](accounts.md) |
-| 把记录带到另一台电脑 | [换了电脑](package.md) |
-
-**已安装旧版**　点左下角齿轮 → 检查更新。安装后，回到设置核对版本号。
-
-截图来自 Mac 版 0.7.2，使用虚构的书店项目和示例账号。专业版交接画面取自同版测试环境。部分画面只截取操作区域。不同助手、会员状态和本机数据会影响可用按钮。
+如果列表里没有项目，先确认助手在这台 Mac 上有本地记录。只存在于网页的聊天无法靠本机扫描找回。下一步可以试试[查找一段对话](find.md)。
 
 ---
 
-[使用手册](README.md) · [把不同助手的对话归到同一个项目 →](projects.md)
+[回到图文手册](README.md) · [反馈问题](https://github.com/lick201010-lab/agentferry/issues/new/choose)

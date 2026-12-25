@@ -1,57 +1,54 @@
-[中文首页](../../README.zh-CN.md) · [English](../en/README.md) · [更新记录](../../CHANGELOG.md)
+[中文首页](../../README.zh-CN.md) · [English](../en/README.md) · [下载 Mac 版 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# AgentFerry 使用手册
+# AgentFerry 图文手册
 
-第一次用，先看[安装和第一次使用](start.md)。如果刚用 Claude 做完一半，想让 Codex 接着做，直接看[交接示例](handoff.md)。
+**先想想，你想在哪儿看到下一条回复？**
 
-| 要带走什么 | 应该用哪个功能 |
-|---|---|
-| 当前进度、待办和必要的说明 | [桌面交接](handoff.md) 或 [聊天里交接](chat.md) |
-| 多段聊天原文 | [批量复制](copy.md) 或 [换 Claude 账号](accounts.md) |
-| 到另一台电脑继续用的记录 | [同步包](package.md) 或 [云盘同步](cloud.md) |
-| 助手的规则和工作流 | [同步规则与技能](environment.md) |
+- 还在 Claude，只是换了个账号 → [找回旧对话](accounts.md)
+- 刚跟 Claude 商量好，想请 Codex 动手 → [带着原对话换助手](handoff.md)
+- 新 Mac 已经摆在桌上了 → [把对话带过去](package.md)
 
-教程配图来自 Mac 版 0.7.2，使用虚构项目「春日书店」和示例账号。专业版交接画面取自同版测试环境。具体可用功能取决于助手、系统和会员状态。
+第一次用？从[安装图解](start.md)开始。下面这三个入口，就在最近项目的下方。
 
-## 第一次用
+![从首页选择下一步](../images/0.7.6/zh/home.png)
 
-- [安装和第一次使用](start.md)
-- [把不同助手的对话归到同一个项目](projects.md)
-- [找回上次的对话](find.md)
+## 从这里开始
 
-## 让另一位助手接手
+- [安装和第一次打开](start.md)
+- [找一段旧对话](find.md)
+- [同一个项目有两个名字，怎么放在一起？](projects.md)
+- [找助手和助手的项目](agents.md)
 
-- [从 Claude 交给 Codex 接着做](handoff.md)
-- [连接 Claude Desktop 和 Codex](connect.md)
-- [在聊天框里交接和查看项目](chat.md)
+## 继续一项工作
 
-## 带走聊天记录
+- [从 Claude 换到 Codex 接着做](handoff.md)
+- [只复制一段，还是带上整个项目？](copy.md)
+- [换了 Claude 账号，找回旧对话](accounts.md)
+- [核对一段对话有没有带过来](checkup.md)
+- [把聊天带到新电脑](package.md)
+- [用自己的云盘传 Claude 对话](cloud.md)
 
-- [换 Claude 账号，保留原来的对话](accounts.md)
-- [把多段对话复制给另一位助手](copy.md)
-- [用同步包换电脑](package.md)
-- [通过自己的云盘传对话](cloud.md)
+## 整理与保护
 
-## 管理助手
+- [清理重复对话或归档旧项目](clean.md)
+- [先备份，再试恢复](backup.md)
+- [撤回刚才的操作](undo.md)
 
-- [看各助手装了什么、缺了什么](agents.md)
-- [看剩余额度、校准和提醒](usage.md)
-- [对比 CLAUDE.md 和 AGENTS.md](rules.md)
-- [查看技能，给缺少的助手安装](skills.md)
-- [存提示词、装到助手、组成技能](prompts.md)
-- [把规则和技能一起复制给另一个助手](environment.md)
+## 各助手的配置
 
-## 备份和检查
+- [查看项目规则，比较 Claude 和 Codex](rules.md)
+- [启用或停用一个技能](skills.md)
+- [保存经常用的一句话](prompts.md)
+- [补齐另一个助手缺少的规则与技能](environment.md)
+- [看剩余额度](usage.md)
 
-- [设置自动备份，恢复指定内容](backup.md)
-- [撤销一次导入或恢复](undo.md)
-- [读懂体检结果，处理需要关注的项目](checkup.md)
+## 更多帮助
 
-## 账号和帮助
-
-- [登录会员、领试用、检查更新](settings.md)
-- [常见问题与故障排查](faq.md)
+- [登录会员、更新和隐私设置](settings.md)
+- [什么时候需要连接聊天助手？](connect.md)
+- [已连接时，在聊天框交接进度](chat.md)
+- [遇到问题先看这里](faq.md)
 
 ---
 
-[下载 Mac 版 0.7.2](https://downloads.agentferry.app/AgentFerry-Mac-0.7.2.dmg) · [报告问题](https://github.com/lick201010-lab/agentferry/issues/new/choose)
+<sub>这份手册适用于 Mac 版 0.7.6。截图用「春日书店」演示，助手退出与重开由演示环境模拟。功能以你的助手和会员方案为准。</sub>

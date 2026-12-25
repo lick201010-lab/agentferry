@@ -1,18 +1,15 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/checkup.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/checkup.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Read a checkup and decide what to fix
+# Check whether a chat arrived
 
-Choose **Checkup** in the sidebar and wait for the scan. Read the update time and the areas needing attention first. One area can include several files or projects.
+Older guides refer to Checkup. For a transfer in 0.7.6, use these checks.
 
-![A rules mismatch needs attention. Chats in other accounts and missing skills are optional suggestions.](../images/en/checkup.png)
+1. [Find the original chat](find.md). Note the last reply, assistant and date.
+2. Check the receiving account under [Switch account](accounts.md) or the assistant and scope under [Switch assistant](handoff.md). Keep the original if a transcript is incomplete.
+3. Compare completed and skipped counts. Open the destination conversation and check the last few messages. Matching titles alone cannot confirm a complete transfer.
 
-1. For mismatched project rules, open **Rules** and [compare the project files](rules.md). Share individual instructions only if they apply to both assistants. Intentional differences can stay.
-2. Review **Optional suggestions** separately. You may want chats to stay in different accounts or a skill to run in just one assistant.
-3. If offered a batch of actions, select only changes you understand and want. Reopen Checkup afterwards and look for the item you addressed.
-4. Expand **Diagnostic details** for more context. If you see **Security scan incomplete**, choose **Scan again** and wait for the result.
-
-An empty chat history leaves nothing to examine. The check covers the records AgentFerry can read and recognize.
+![Home offers to restore an earlier chat](../images/0.7.6/en/restore.png)
 
 ---
 
-[← Undo an import or restore](undo.md) · [User guide](README.md) · [Sign in, manage a trial and check for updates →](settings.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

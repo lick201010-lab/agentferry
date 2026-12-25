@@ -1,19 +1,15 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/undo.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/undo.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Undo an import or restore
+# Undo a recent action
 
-If you just imported the wrong items, check Undo history. If you need something from a few days ago, look at [your backups](backup.md).
+Go to **Clean up → Undo history**. Match the action, time and chat count. In this example, one chat was copied to Codex.
 
-1. Choose **Home → Auto backup → Undo history**. Use the tabs at the top to switch back to backups.
-2. Match the time, assistant and scope of the operation. Save work done since then. Review what would change before confirming an undo.
-3. Reopen the destination assistant or project. Check both the restored content and unrelated records.
+![Check the action and count before choosing Undo](../images/0.7.6/en/undo.png)
 
-![An empty Undo history explains which operations can create an entry](../images/en/undo.png)
+Choose **Undo** on that row and read the confirmation. If the assistant must close, wait for any active tasks. Check the original record afterward.
 
-**Empty history?** Only supported operations with a recorded undo entry appear here, including eligible imports and restores. If the matching entry is missing, check the backups and actual destination first. Repeating the import can create more changes.
-
-Local undo cannot retract text already sent to another service, a package shared with someone else or copies on another computer.
+New replies in a copied conversation can prevent an undo. Keep both copies and inspect your [backups](backup.md). Only entries offering **Undo** support this action.
 
 ---
 
-[← Back up and restore selected items](backup.md) · [User guide](README.md) · [Read a checkup and decide what to fix →](checkup.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

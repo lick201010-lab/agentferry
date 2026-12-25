@@ -1,24 +1,21 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/accounts.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/accounts.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Keep your chats when switching Claude accounts
+# Recover chats after changing Claude accounts
 
-On the same Mac, go to **Home → Switch accounts**. Save any work in progress. This flow handles Claude conversations on this Mac. Your AgentFerry subscription has its own sign-in.
+Sign in to the destination account **in Claude**. Signing in at the bottom of AgentFerry manages your plan. If the new account has no local records, follow the prompt to send one ordinary message in Claude and return.
 
-![Four chats are available in the old Claude account. The destination is waiting for sign-in.](../images/en/account.png)
+1. Open **Home → Switch account**. Check the earlier account on the left and **Current account** on the right. If several sources exist, click the left side to choose one. Match its date and project.
+2. Click the project name below the main button to review the scope. The example restores one chat from Summer Reads. Stop if the project or account is wrong.
 
-## Still signed in to the old account
+![Earlier account, receiving account and the selected Summer Reads chat count](../images/0.7.6/en/account-scope.png)
 
-1. Check the address and chat count on the left. Choose **Back up old account first** and wait for the prompt to switch.
-2. Sign out of Claude and sign in to Claude with the new account. If AgentFerry asks you to open Code, start an ordinary chat in the new account’s Code tab so it can locate your records.
-3. Back in AgentFerry, read both addresses. The old account should be on the left and the receiving account on the right. Continue only when the direction is correct.
-4. Open a familiar conversation in the new account and compare the last few messages. Keep the backup until you have checked the result.
+3. Let Claude finish replying, then choose **Restore to this account**. Claude will quit first. After it reopens, check the last messages in the project, including any replies you added after switching accounts.
+4. If any chats could not be verified or restored, keep the originals and backups. Note how many were skipped and choose **Check again**. The restored count covers only completed chats.
 
-## Already switched
+![Destination account and the warning that Claude will close](../images/0.7.6/en/account.png)
 
-Choose **Already switched? Check accounts again**. Check how many conversations are still available locally or in a saved backup. If a project folder is missing, reconnect the external drive or locate the correct folder.
-
-**Conversation unavailable?** A title can survive without the full conversation. Check [your backups](backup.md) before retrying or cleaning anything up. AgentFerry cannot recover web-only conversations that were never saved locally.
+You can look for earlier work as long as records remain readable on this Mac. If local data is gone, check [backups](backup.md). For another organization under the same account, switch organizations in Claude first.
 
 ---
 
-[← Send a handoff from chat](chat.md) · [User guide](README.md) · [Copy conversations to another assistant →](copy.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

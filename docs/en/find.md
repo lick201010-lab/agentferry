@@ -1,19 +1,13 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/find.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/find.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Find and reopen a conversation
+# Find an earlier conversation
 
-Remember discussing coupons but forgot which assistant you used? Press **⌘K** and type part of the chat title. Use the arrow keys and Return to open a result, or **Esc** to leave search.
+1. Click the magnifier or **Projects → Search projects and chats**. Enter part of the project or chat title, such as “checkout”.
+2. Open a match. Use the assistant, account and date to distinguish similar titles. Inside a chat, use **Rename**, **Copy full chat** or **Read more** where available.
+3. To stay in the original assistant, go back to the project and choose **Continue in Claude**. To move the text to another assistant, [check the scope](copy.md).
 
-![The command bar finds projects, chats and actions, and highlights pending decisions](../images/en/search.png)
-
-1. Alternatively, open **Projects**, expand **Earlier** and check the project’s full conversation list.
-2. Open a chat and read the title, assistant name and last exchange. Here Claude finished adding coupons but still needs to test expired ones.
-3. Choose **Open Claude** to return to the original assistant. If it opens at its home screen, choose **Copy title** and search in Claude. To change assistants, [preview a handoff](handoff.md).
-
-![The Spring Books conversation has controls to copy the title, open Claude or hand off](../images/en/chat.png)
-
-Click the project name at the top left to return. If related chats live in different folders, [group them in the same project](projects.md).
+![Spring Books with the last reply, chat titles and assistant names](../images/0.7.6/en/project.png)
 
 ---
 
-[← Group chats from different assistants](projects.md) · [User guide](README.md) · [Hand off work from Claude to Codex →](handoff.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)

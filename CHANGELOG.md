@@ -2,6 +2,24 @@
 
 [English guide](docs/en/README.md) · [中文手册](docs/zh/README.md) · [Releases](https://github.com/lick201010-lab/agentferry/releases)
 
+## 0.7.6 · 2026-12-24
+
+[Download for Mac · 下载 Mac 版 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg) · Apple silicon · macOS 13+
+
+- Check which Claude account will receive a restore. The app reports chats it cannot verify.
+- Switch assistants with the most recent conversation or choose a wider scope. Free includes three direct chat copies per month.
+- Find quota in the sidebar. Review cleanup candidates before removing them.
+
+- 换 Claude 账号前核对接收方，未核对完整的记录会单独提示。
+- 换助手默认带最近一段对话，也可以调整范围。免费版每月可直接复制 3 段。
+- 侧栏可查看剩余额度。整理时先核对候选记录，再决定移除哪些。
+
+**AgentFerry-Mac-0.7.6.dmg** · SHA-256
+
+~~~text
+23144cdc8989a10af5303b76a231802028b897749c34794dc86e1da9217d5719
+~~~
+
 ## 0.7.2 · 2026-12-14
 
 [Download for Mac · 下载 Mac 版](https://downloads.agentferry.app/AgentFerry-Mac-0.7.2.dmg) · Apple silicon · macOS 13+

@@ -1,23 +1,18 @@
-[Overview](../../README.md) · [User guide](README.md) · [简体中文](../zh/settings.md)
+[Home](../../README.md) · [User guide](README.md) · [简体中文](../zh/settings.md) · [Download for Mac 0.7.6](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg)
 
-# Sign in, manage a trial and check for updates
+# Sign in, update and choose privacy settings
 
-Click the gear at the bottom left to open **Settings**. You can browse local projects before signing in. Claude and Codex each manage their own accounts.
+Open **Settings** with the gear at the bottom left.
 
-<img src="../images/en/preferences.png" width="808" alt="Sign-in, interface language and connection check in Settings">
+![Language, backups, cloud sync, account, updates and crash reports](../images/0.7.6/en/settings.png)
 
-## Membership and trial
+- **Account and plan** manages your AgentFerry membership. After purchase, sign in with the checkout email. [See plans](https://agentferry.app/pricing)
+- **App updates → Check for updates** upgrades an existing installation. If the transfer fails, [download the Mac installer](https://downloads.agentferry.app/AgentFerry-Mac-0.7.6.dmg) again.
+- **Crash reports** offers Ask each time, Send automatically and Never send. [Privacy policy](https://agentferry.app/privacy-en)
+- **Diagnostics and recovery** lets you copy or export diagnostics, restore from backup or import a setup package. Remove personal paths, emails and chat content before reporting issues.
 
-1. Choose **Sign in** and follow the browser instructions. If you purchased Pro, use your checkout email. Return to the app and check the account and plan at the bottom left.
-2. Eligible new accounts can claim a seven-day trial. During the trial, the **7 more Pro days** link above your account shows when submissions open. Starting in the final 24 hours, eligible users can submit feedback for seven additional days, once per account and device.
-3. After signing in, check **Devices and account management** in Settings. If a purchase is missing, check the email, payment status and network before attempting another purchase. See [plans and pricing](https://agentferry.app/pricing) for current terms. Other assistants’ subscriptions are separate.
-
-## Interface and updates
-
-- Choose **English** or **简体中文** under **Interface language**. **Check connection** tests [chat integration](connect.md).
-- Under **Backup & updates**, read the version and choose **Check for updates**. If automatic updates are enabled, downloaded updates install when you quit. Save your work and reopen to check the version.
-- For sign-in or update connection issues, start with **Help and feedback → Network diagnostics**. Remove personal information from support requests.
+To change your Claude account, sign in inside Claude and [recover earlier chats](accounts.md).
 
 ---
 
-[← Read a checkup and decide what to fix](checkup.md) · [User guide](README.md) · [Frequently asked questions and troubleshooting →](faq.md)
+[Back to the guide](README.md) · [Report an issue](https://github.com/lick201010-lab/agentferry/issues/new/choose)
